@@ -1,10 +1,10 @@
 import React from 'react';
 import { View, Text, StyleSheet, TouchableOpacity, Alert } from 'react-native';
 import { useRouter } from 'expo-router';
-import { colors, typography, spacing } from '../../theme';
-import { ScreenWrapper } from '../../components/common';
-import { Button, Card } from '../../components/ui';
-import { useAuthStore, useWorkoutStore, useProgressStore } from '../../stores';
+import { colors, typography, spacing } from 'C:\\Users\\91700\\Downloads\\FORGE\\forge\\src\\theme';
+import { ScreenWrapper } from 'C:\\Users\\91700\\Downloads\\FORGE\\forge\\src\\components\\common';
+import { Button, Card } from 'C:\\Users\\91700\\Downloads\\FORGE\\forge\\src\\components\\ui';
+import { useAuthStore, useWorkoutStore, useProgressStore } from 'C:\\Users\\91700\\Downloads\\FORGE\\forge\\src\\stores';
 
 export default function ProfileScreen() {
   const router = useRouter();

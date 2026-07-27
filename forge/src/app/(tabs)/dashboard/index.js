@@ -1,11 +1,11 @@
 import React from 'react';
 import { View, Text, StyleSheet, TouchableOpacity } from 'react-native';
 import { useRouter } from 'expo-router';
-import { colors, typography, spacing } from '../../theme';
-import { ScreenWrapper, SectionHeader, StatCard, ProgressBar } from '../../components/common';
-import { Button, Card, Badge } from '../../components/ui';
-import { VolumeChart } from '../../components/dashboard';
-import { useAuthStore, useWorkoutStore, useProgressStore } from '../../stores';
+import { colors, typography, spacing } from 'C:\\Users\\91700\\Downloads\\FORGE\\forge\\src\\theme';
+import { ScreenWrapper, SectionHeader, StatCard, ProgressBar } from 'C:\\Users\\91700\\Downloads\\FORGE\\forge\\src\\components\\common';
+import { Button, Card, Badge } from 'C:\\Users\\91700\\Downloads\\FORGE\\forge\\src\\components\\ui';
+import { VolumeChart } from 'C:\\Users\\91700\\Downloads\\FORGE\\forge\\src\\components\\dashboard';
+import { useAuthStore, useWorkoutStore, useProgressStore } from 'C:\\Users\\91700\\Downloads\\FORGE\\forge\\src\\stores';
 
 export default function DashboardScreen() {
   const router = useRouter();

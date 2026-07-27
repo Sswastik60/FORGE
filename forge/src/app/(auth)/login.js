@@ -1,8 +1,8 @@
 import React, { useState } from 'react';
 import { View, Text, StyleSheet, KeyboardAvoidingView, Platform, ScrollView } from 'react-native';
 import { useRouter } from 'expo-router';
-import { colors, typography, spacing } from '../../theme';
-import { Button, Input } from '../../components/ui';
+import { colors, typography, spacing } from 'C:\\Users\\91700\\Downloads\\FORGE\\forge\\src\\theme';
+import { Button, Input } from 'C:\\Users\\91700\\Downloads\\FORGE\\forge\\src\\components\\ui';
 import { useAuthStore } from '../../stores';
 
 export default function LoginScreen() {

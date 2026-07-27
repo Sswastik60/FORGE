@@ -1,10 +1,10 @@
 import React, { useState } from 'react';
 import { View, Text, StyleSheet, TouchableOpacity, Alert } from 'react-native';
 import { useRouter } from 'expo-router';
-import { colors, typography, spacing } from '../../theme';
-import { ScreenWrapper, SectionHeader, EmptyState } from '../../components/common';
-import { Button, Card, Badge } from '../../components/ui';
-import { useWorkoutStore } from '../../stores';
+import { colors, typography, spacing } from 'C:\\Users\\91700\\Downloads\\FORGE\\forge\\src\\theme';
+import { ScreenWrapper, SectionHeader, EmptyState } from 'C:\\Users\\91700\\Downloads\\FORGE\\forge\\src\\components\\common';
+import { Button, Card, Badge } from 'C:\\Users\\91700\\Downloads\\FORGE\\forge\\src\\components\\ui';
+import { useWorkoutStore } from 'C:\\Users\\91700\\Downloads\\FORGE\\forge\\src\\stores';
 
 export default function WorkoutsScreen() {
   const router = useRouter();
